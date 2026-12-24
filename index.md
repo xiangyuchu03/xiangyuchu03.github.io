@@ -14,7 +14,7 @@ Latest update: Dec 21, 2026
 
 ## News
 <ul id="news-list">
-    <li class="news-item"><strong>[Oct 2026]</strong> One paper about <strong> Surgical Simulation Platform </strong> is accepted to ISMR 2027. Congrats, Yunxi! </li>
+    <li class="news-item"><strong>[Dec 2026]</strong> One paper about <strong> Surgical Simulation Platform </strong> is accepted to ISMR 2027. Congrats, Yunxi! </li>
     <li class="news-item"><strong>[Dec 2026]</strong> One paper about <strong> Surgical Robot Drilling </strong> is accepted to TMRB. </li>
     <li class="news-item"><strong>[Oct 2026]</strong> One paper about <strong> Hospital Service Robot Navigation </strong> is accepted to Robot Learning by Weifan Zhang. Congrats! </li>
     <li class="news-item"><strong>[May 2026]</strong> One paper about <strong> Propeller-Assisted Robust 3D Hopping </strong> is accepted to CASE 2026 by Chuhan Zhang (Summer intern in 2025). Congrats! (Finalist for Best Student Paper Award) </li>
